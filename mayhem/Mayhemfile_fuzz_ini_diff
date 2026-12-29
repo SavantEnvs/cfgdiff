@@ -1,0 +1,9 @@
+project: savantenvs/cfgdiff
+target: fuzz-ini-diff
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-ini-diff/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-ini-diff
+    libfuzzer: true
+    timeout: 30

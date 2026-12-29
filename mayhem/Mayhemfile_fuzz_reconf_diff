@@ -1,0 +1,9 @@
+project: savantenvs/cfgdiff
+target: fuzz-reconf-diff
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-reconf-diff/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-reconf-diff
+    libfuzzer: true
+    timeout: 30

@@ -1,0 +1,9 @@
+project: savantenvs/cfgdiff
+target: fuzz-xml-diff
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-xml-diff/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-xml-diff
+    libfuzzer: true
+    timeout: 30
